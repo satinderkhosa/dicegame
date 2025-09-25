@@ -69,8 +69,7 @@ function simulate() {
 
 
     let endTime = Date.now();
-    console.log(startTime);
-    console.log(endTime);
+    
     let elapsedSeconds = (endTime - startTime) / 1000
     console.log("Total simulation took " + elapsedSeconds.toFixed(2) + " seconds.");
 
